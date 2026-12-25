@@ -1,0 +1,3 @@
+# name  url  commit  (both databases were read at these commits, 2026-12-25)
+pypa-advisory-database  https://github.com/pypa/advisory-database  9b4230166458e439b057286c2a06627b2dd44066
+advisory-database  https://github.com/github/advisory-database  0fb064982834df58a75c1132042a29dadf02a198

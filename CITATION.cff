@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Nếu dùng mã hoặc dữ liệu của kho này, xin trích dẫn như dưới đây."
+title: "pypi-patch-presence: kiểm chứng phạm vi phiên bản của cảnh báo lỗ hổng PyPI ngay trên gói phát hành"
+type: software
+authors:
+  - alias: cvdoancyber
+    email: cvdoan.cyber@gmail.com
+version: 0.1.0
+date-released: "2026-12-25"
+license: MIT
+repository-code: "https://github.com/cvdoancyber/ypi-patch-presence"
+keywords:
+  - software supply chain
+  - vulnerability database
+  - PyPI
+  - OSV
+  - patch presence
+  - affected versions

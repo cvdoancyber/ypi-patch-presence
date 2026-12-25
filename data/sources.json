@@ -1,0 +1,12 @@
+{
+ "advisory-database": {
+  "commit": "0fb064982834df58a75c1132042a29dadf02a198",
+  "date": "2026-12-25",
+  "url": "https://github.com/github/advisory-database"
+ },
+ "pypa-advisory-database": {
+  "commit": "9b4230166458e439b057286c2a06627b2dd44066",
+  "date": "2026-12-25",
+  "url": "https://github.com/pypa/advisory-database"
+ }
+}

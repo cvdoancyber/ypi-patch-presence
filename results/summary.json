@@ -1,0 +1,508 @@
+{
+ "labels": {
+  "absent": 6339,
+  "error": 81,
+  "partial": 3216,
+  "patched": 17593,
+  "unclear": 17957,
+  "vulnerable": 22219
+ },
+ "labels_final": {
+  "absent": 6339,
+  "error": 81,
+  "partial": 3216,
+  "patched": 17593,
+  "unclear": 18020,
+  "vulnerable": 22156
+ },
+ "later_changes": 63,
+ "manual_review": {
+  "agree_patched": {
+   "cases": 4,
+   "causes": {},
+   "finding_ci95": [
+    0.0,
+    0.0
+   ],
+   "finding_correct": 0,
+   "finding_judged": 0,
+   "finding_precision": null,
+   "judged": 4,
+   "label_ci95": [
+    0.51,
+    1.0
+   ],
+   "label_correct": 4,
+   "label_precision": 1.0
+  },
+  "agree_vulnerable": {
+   "cases": 4,
+   "causes": {},
+   "finding_ci95": [
+    0.0,
+    0.0
+   ],
+   "finding_correct": 0,
+   "finding_judged": 0,
+   "finding_precision": null,
+   "judged": 4,
+   "label_ci95": [
+    0.51,
+    1.0
+   ],
+   "label_correct": 4,
+   "label_precision": 1.0
+  },
+  "alarm_fixed_earlier": {
+   "cases": 12,
+   "causes": {
+    "backport-unlisted": 3,
+    "boundary-too-late": 2,
+    "commit-unclear": 2,
+    "incomplete-earlier-fix": 1,
+    "introducing-commit": 2,
+    "non-fix-commit": 2
+   },
+   "finding_ci95": [
+    0.237,
+    0.763
+   ],
+   "finding_correct": 5,
+   "finding_judged": 10,
+   "finding_precision": 0.5,
+   "judged": 12,
+   "label_ci95": [
+    0.757,
+    1.0
+   ],
+   "label_correct": 12,
+   "label_precision": 1.0
+  },
+  "all alarms": {
+   "cases": 12,
+   "causes": {
+    "backport-unlisted": 3,
+    "boundary-too-late": 2,
+    "commit-unclear": 2,
+    "incomplete-earlier-fix": 1,
+    "introducing-commit": 2,
+    "non-fix-commit": 2
+   },
+   "finding_ci95": [
+    0.237,
+    0.763
+   ],
+   "finding_correct": 5,
+   "finding_judged": 10,
+   "finding_precision": 0.5,
+   "judged": 12,
+   "label_ci95": [
+    0.757,
+    1.0
+   ],
+   "label_correct": 12,
+   "label_precision": 1.0
+  },
+  "all cases": {
+   "cases": 44,
+   "causes": {
+    "backport-unlisted": 3,
+    "boundary-too-early": 10,
+    "boundary-too-late": 2,
+    "commit-unclear": 2,
+    "doc-only-fix": 1,
+    "feature-history-unchecked": 3,
+    "feature-not-present": 1,
+    "incomplete-earlier-fix": 1,
+    "introducing-commit": 2,
+    "line-unlisted": 2,
+    "non-fix-commit": 2,
+    "range-tie-artifact": 1,
+    "start-too-late": 6
+   },
+   "finding_ci95": [
+    0.591,
+    0.882
+   ],
+   "finding_correct": 23,
+   "finding_judged": 30,
+   "finding_precision": 0.767,
+   "judged": 44,
+   "label_ci95": [
+    0.92,
+    1.0
+   ],
+   "label_correct": 44,
+   "label_precision": 1.0
+  },
+  "all misses": {
+   "cases": 24,
+   "causes": {
+    "boundary-too-early": 10,
+    "doc-only-fix": 1,
+    "feature-history-unchecked": 3,
+    "feature-not-present": 1,
+    "line-unlisted": 2,
+    "range-tie-artifact": 1,
+    "start-too-late": 6
+   },
+   "finding_ci95": [
+    0.699,
+    0.972
+   ],
+   "finding_correct": 18,
+   "finding_judged": 20,
+   "finding_precision": 0.9,
+   "judged": 24,
+   "label_ci95": [
+    0.862,
+    1.0
+   ],
+   "label_correct": 24,
+   "label_precision": 1.0
+  },
+  "missed_fixed": {
+   "cases": 12,
+   "causes": {
+    "boundary-too-early": 10,
+    "doc-only-fix": 1,
+    "range-tie-artifact": 1
+   },
+   "finding_ci95": [
+    0.623,
+    0.984
+   ],
+   "finding_correct": 10,
+   "finding_judged": 11,
+   "finding_precision": 0.909,
+   "judged": 12,
+   "label_ci95": [
+    0.757,
+    1.0
+   ],
+   "label_correct": 12,
+   "label_precision": 1.0
+  },
+  "missed_line": {
+   "cases": 6,
+   "causes": {
+    "feature-history-unchecked": 1,
+    "line-unlisted": 2,
+    "start-too-late": 3
+   },
+   "finding_ci95": [
+    0.566,
+    1.0
+   ],
+   "finding_correct": 5,
+   "finding_judged": 5,
+   "finding_precision": 1.0,
+   "judged": 6,
+   "label_ci95": [
+    0.61,
+    1.0
+   ],
+   "label_correct": 6,
+   "label_precision": 1.0
+  },
+  "missed_start": {
+   "cases": 6,
+   "causes": {
+    "feature-history-unchecked": 2,
+    "feature-not-present": 1,
+    "start-too-late": 3
+   },
+   "finding_ci95": [
+    0.301,
+    0.954
+   ],
+   "finding_correct": 3,
+   "finding_judged": 4,
+   "finding_precision": 0.75,
+   "judged": 6,
+   "label_ci95": [
+    0.61,
+    1.0
+   ],
+   "label_correct": 6,
+   "label_precision": 1.0
+  }
+ },
+ "network": {
+  "bytes": 21113781187,
+  "requests": 92683
+ },
+ "offsets": {
+  "ghsa_range": {
+   "alarm_fixed_earlier": {
+    "1": 47,
+    "2": 17,
+    "3": 11,
+    "4": 13,
+    "5": 6,
+    "6": 23
+   },
+   "missed_fixed": {
+    "1": 9,
+    "2": 1,
+    "3": 2,
+    "5": 1,
+    "6": 1
+   }
+  },
+  "pypa_range": {
+   "alarm_fixed_earlier": {
+    "1": 54,
+    "2": 18,
+    "3": 12,
+    "4": 13,
+    "5": 8,
+    "6": 28
+   },
+   "missed_fixed": {
+    "1": 30,
+    "2": 3,
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 6
+   }
+  },
+  "pypa_versions": {
+   "alarm_fixed_earlier": {
+    "1": 54,
+    "2": 16,
+    "3": 11,
+    "4": 13,
+    "5": 8,
+    "6": 28
+   },
+   "missed_fixed": {
+    "1": 29,
+    "2": 3,
+    "3": 2,
+    "4": 1,
+    "5": 2,
+    "6": 6
+   }
+  }
+ },
+ "pypa_vs_ghsa": {
+  "alarm_fixed_earlier | alarm_fixed_earlier": 95,
+  "alarm_fixed_earlier | alarm_wide": 1,
+  "alarm_fixed_earlier | consistent": 26,
+  "alarm_fixed_earlier | missed_fixed": 1,
+  "alarm_fixed_earlier | missed_line": 1,
+  "alarm_fixed_earlier | missed_prerelease": 4,
+  "alarm_prerelease | alarm_fixed_earlier": 1,
+  "alarm_prerelease | alarm_prerelease": 125,
+  "alarm_prerelease | alarm_wide": 1,
+  "alarm_prerelease | consistent": 19,
+  "alarm_prerelease | missed_prerelease": 1,
+  "alarm_wide | alarm_fixed_earlier": 3,
+  "alarm_wide | alarm_wide": 3,
+  "alarm_wide | consistent": 8,
+  "alarm_wide | missed_line": 1,
+  "consistent | alarm_fixed_earlier": 8,
+  "consistent | alarm_prerelease": 5,
+  "consistent | alarm_wide": 1,
+  "consistent | consistent": 1977,
+  "consistent | missed_fixed": 4,
+  "consistent | missed_line": 9,
+  "consistent | missed_prerelease": 4,
+  "consistent | missed_start": 5,
+  "consistent | unconfirmed": 1,
+  "inconclusive | inconclusive": 339,
+  "missed_fixed | alarm_prerelease": 2,
+  "missed_fixed | consistent": 35,
+  "missed_fixed | missed_fixed": 27,
+  "missed_fixed | missed_line": 3,
+  "missed_fixed | missed_prerelease": 4,
+  "missed_line | alarm_prerelease": 1,
+  "missed_line | consistent": 20,
+  "missed_line | missed_line": 115,
+  "missed_line | missed_prerelease": 15,
+  "missed_line | unconfirmed": 3,
+  "missed_prerelease | alarm_prerelease": 1,
+  "missed_prerelease | consistent": 18,
+  "missed_prerelease | missed_line": 2,
+  "missed_prerelease | missed_prerelease": 120,
+  "missed_prerelease | unconfirmed": 1,
+  "missed_start | consistent": 4,
+  "missed_start | missed_start": 16,
+  "unconfirmed | consistent": 2,
+  "unconfirmed | missed_line": 1,
+  "unconfirmed | unconfirmed": 22
+ },
+ "signatures": {
+  "fetch failed": 30,
+  "no informative line": 5,
+  "no parent": 12,
+  "no shipped file changed": 1002,
+  "ok": 4623,
+  "too many files": 8
+ },
+ "sources": {
+  "advisory-database": {
+   "commit": "0fb064982834df58a75c1132042a29dadf02a198",
+   "date": "2026-12-25",
+   "url": "https://github.com/github/advisory-database"
+  },
+  "pypa-advisory-database": {
+   "commit": "9b4230166458e439b057286c2a06627b2dd44066",
+   "date": "2026-12-25",
+   "url": "https://github.com/pypa/advisory-database"
+  }
+ },
+ "unit_kinds": {
+  "ghsa_range": {
+   "alarm_fixed_earlier": 117,
+   "alarm_prerelease": 190,
+   "alarm_start": 1,
+   "alarm_wide": 6,
+   "missed_fixed": 32,
+   "missed_line": 173,
+   "missed_prerelease": 251,
+   "missed_start": 42
+  },
+  "pypa_range": {
+   "alarm_fixed_earlier": 133,
+   "alarm_prerelease": 186,
+   "alarm_wide": 16,
+   "missed_fixed": 72,
+   "missed_line": 176,
+   "missed_prerelease": 261,
+   "missed_start": 36
+  },
+  "pypa_versions": {
+   "alarm_fixed_earlier": 130,
+   "alarm_prerelease": 185,
+   "alarm_wide": 14,
+   "missed_fixed": 71,
+   "missed_line": 175,
+   "missed_prerelease": 261,
+   "missed_start": 37
+  }
+ },
+ "unit_kinds_unconfirmed": {
+  "ghsa_range": {
+   "alarm_fixed_earlier": 3,
+   "alarm_prerelease": 3,
+   "missed_fixed": 23,
+   "missed_line": 15,
+   "missed_prerelease": 6
+  },
+  "pypa_range": {
+   "alarm_fixed_earlier": 2,
+   "alarm_prerelease": 1,
+   "missed_fixed": 21,
+   "missed_line": 14,
+   "missed_prerelease": 6
+  },
+  "pypa_versions": {
+   "alarm_fixed_earlier": 2,
+   "alarm_prerelease": 1,
+   "missed_fixed": 21,
+   "missed_line": 38,
+   "missed_prerelease": 7
+  }
+ },
+ "unit_level": {
+  "ghsa_range": {
+   "alarm_fixed_earlier": 115,
+   "alarm_prerelease": 155,
+   "alarm_start": 1,
+   "alarm_wide": 6,
+   "consistent": 2504,
+   "inconclusive": 405,
+   "missed_fixed": 32,
+   "missed_line": 159,
+   "missed_prerelease": 171,
+   "missed_start": 25,
+   "unconfirmed": 31
+  },
+  "pypa_range": {
+   "alarm_fixed_earlier": 131,
+   "alarm_prerelease": 148,
+   "alarm_wide": 15,
+   "consistent": 2029,
+   "inconclusive": 370,
+   "missed_fixed": 72,
+   "missed_line": 154,
+   "missed_prerelease": 142,
+   "missed_start": 20,
+   "unconfirmed": 25
+  },
+  "pypa_versions": {
+   "alarm_fixed_earlier": 128,
+   "alarm_prerelease": 148,
+   "alarm_wide": 13,
+   "consistent": 2017,
+   "inconclusive": 370,
+   "missed_fixed": 71,
+   "missed_line": 154,
+   "missed_prerelease": 143,
+   "missed_start": 21,
+   "unconfirmed": 42
+  }
+ },
+ "unit_status": {
+  "measured": 3655,
+  "no claimed boundary among released versions": 224,
+  "no usable fixing commit": 4547,
+  "no usable release file": 2,
+  "not on PyPI": 42
+ },
+ "units": 8470,
+ "units_decided": 3219,
+ "units_with_commit": 5597,
+ "version_level": {
+  "ghsa_range": {
+   "agree": 36370,
+   "alarm_fixed_earlier": 339,
+   "alarm_fixed_earlier (unconfirmed)": 21,
+   "alarm_prerelease": 421,
+   "alarm_prerelease (unconfirmed)": 4,
+   "alarm_start": 1,
+   "alarm_wide": 41,
+   "missed_fixed": 61,
+   "missed_fixed (unconfirmed)": 97,
+   "missed_line": 789,
+   "missed_line (unconfirmed)": 117,
+   "missed_prerelease": 1118,
+   "missed_prerelease (unconfirmed)": 43,
+   "missed_start": 136
+  },
+  "pypa_range": {
+   "agree": 31041,
+   "alarm_fixed_earlier": 384,
+   "alarm_fixed_earlier (unconfirmed)": 12,
+   "alarm_prerelease": 408,
+   "alarm_prerelease (unconfirmed)": 1,
+   "alarm_wide": 96,
+   "missed_fixed": 175,
+   "missed_fixed (unconfirmed)": 94,
+   "missed_line": 760,
+   "missed_line (unconfirmed)": 114,
+   "missed_prerelease": 1570,
+   "missed_prerelease (unconfirmed)": 22,
+   "missed_start": 116
+  },
+  "pypa_versions": {
+   "agree": 31059,
+   "alarm_fixed_earlier": 375,
+   "alarm_fixed_earlier (unconfirmed)": 12,
+   "alarm_prerelease": 393,
+   "alarm_prerelease (unconfirmed)": 1,
+   "alarm_wide": 83,
+   "missed_fixed": 174,
+   "missed_fixed (unconfirmed)": 94,
+   "missed_line": 759,
+   "missed_line (unconfirmed)": 162,
+   "missed_prerelease": 1564,
+   "missed_prerelease (unconfirmed)": 23,
+   "missed_start": 122
+  }
+ },
+ "versions_measured": 67405
+}

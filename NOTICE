@@ -1,0 +1,22 @@
+pypi-patch-presence
+Copyright (c) 2026 cvdoancyber
+
+Mã nguồn: giấy phép MIT (xem LICENSE).
+
+Dữ liệu dẫn xuất trong results/ được tạo từ:
+
+* PyPA Advisory Database, https://github.com/pypa/advisory-database
+  (commit 9b4230166458e439b057286c2a06627b2dd44066), giấy phép CC BY 4.0.
+* GitHub Advisory Database, https://github.com/github/advisory-database
+  (commit 0fb064982834df58a75c1132042a29dadf02a198, thư mục advisories/github-reviewed), giấy phép CC BY 4.0.
+* Siêu dữ liệu công khai của PyPI (tên tệp, kích thước, SHA-256, thời điểm tải lên) và các commit công khai
+  trên GitHub. results/raw chỉ chứa mã băm của các dòng mã (BLAKE2b 8 byte) và số đếm, không chứa mã nguồn.
+
+Các tệp dẫn xuất từ hai cơ sở dữ liệu trên (results/raw/units.jsonl.gz, results/*.json, results/*.csv) được
+phân phối lại theo CC BY 4.0, có ghi nguồn như trên; chúng đã được biến đổi (gộp bản ghi theo bí danh, đánh
+giá phạm vi phiên bản, đối chiếu với tệp phát hành).
+
+Loại trừ: 15 đơn vị (260 dòng đo) không có trong dữ liệu công bố. Danh sách nằm trong
+data/excluded-units.sha256 dưới dạng SHA-256 của mã đơn vị; danh sách được lập theo yêu cầu của chủ kho
+về các chuỗi tên không đưa vào kho, trước và độc lập với kết quả đo. Mọi con số trong kho tính trên dữ liệu
+đã loại trừ.
