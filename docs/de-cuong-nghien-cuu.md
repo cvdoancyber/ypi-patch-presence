@@ -15,23 +15,28 @@ thiết hoặc tắt cảnh báo.
 
 Các hướng gần nhất mà chúng tôi tìm được:
 
-- **Xác định phiên bản bị ảnh hưởng ở mức mã nguồn.** V-SZZ truy commit gây lỗi để suy ra phiên bản bị ảnh hưởng
-  ([Bao 2022](https://doi.org/10.1145/3510003.3510113) (chưa đọc toàn văn)); Vision và công trình cùng nhóm xác định
-  phiên bản và thư viện bị ảnh hưởng cho lỗ hổng mã nguồn mở
-  ([Wu 2024a](https://doi.org/10.1145/3691620.3695516) (chưa đọc toàn văn);
-  [Wu 2024b](https://doi.org/10.1145/3597503.3639582) (chưa đọc toàn văn)); VERCATION kết hợp phân tích tĩnh, mô hình
-  ngôn ngữ và phát hiện mã nhân bản ([Cheng 2024](https://arxiv.org/abs/2408.07321) (chưa đọc toàn văn)). Một nghiên
+- **Kiểm phiên bản bị ảnh hưởng trên gói đã phát hành (Java).** Gần nhất là Vision
+  ([Wu 2024a](https://doi.org/10.1145/3691620.3695516)): chữ ký lỗ hổng và chữ ký bản vá lấy từ commit vá trên GitHub;
+  mỗi phiên bản thư viện trên Maven Central được dịch ngược và so khớp qua đồ thị gọi hàm, cắt lát PDG, phân tích taint
+  và nhúng câu lệnh. Trên 102 CVE, 79 thư viện, 12.073 phiên bản (nhãn chuẩn dựng tay, có PoC), Vision đạt precision
+  0,91 và recall 0,94, cao hơn phạm vi ghi trong NVD, Veracode, GitHub, GitLab và Snyk; các báo cáo gửi GitHub và GitLab
+  đã được sửa. Bài không bàn riêng về bản vá ngược, nhánh hết hỗ trợ hay bản tiền phát hành. Một nghiên cứu khác chạy
+  259 mã khai thác trên 28.150 phiên bản của 128 thư viện Java để kiểm phiên bản bị ảnh hưởng
+  ([Chen Z. 2026](https://arxiv.org/abs/2603.25997) (chưa đọc toàn văn)).
+- **Xác định phiên bản bị ảnh hưởng ở mức mã nguồn.** V-SZZ truy commit gây lỗi để suy ra phạm vi bị ảnh hưởng
+  ([Bao 2022](https://doi.org/10.1145/3510003.3510113) (chưa đọc toàn văn)); VERCATION kết hợp phân tích tĩnh, mô hình
+  ngôn ngữ và phát hiện mã nhân bản ([Cheng 2024](https://arxiv.org/abs/2408.07321) (chưa đọc toàn văn)); một nghiên
   cứu thực nghiệm so 12 công cụ loại này trên 1.128 lỗ hổng C/C++ ([Chen 2025](https://arxiv.org/abs/2509.03876)
-  (chưa đọc toàn văn)). Các phương pháp này làm việc trên kho mã và thẻ git, không trên gói đã phát hành.
+  (chưa đọc toàn văn)); công trình cùng nhóm với Vision xác định thư viện và hệ sinh thái bị ảnh hưởng
+  ([Wu 2024b](https://doi.org/10.1145/3597503.3639582) (chưa đọc toàn văn)).
 - **Kiểm tra sự có mặt của bản vá trong tệp nhị phân.** PPT4J kiểm bản vá trong tệp nhị phân Java
-  ([Pan 2024](https://doi.org/10.1145/3597503.3639231) (chưa đọc toàn văn)); hướng này dùng cho một tệp cụ thể, chưa
-  được dùng để kiểm chính phạm vi của cơ sở dữ liệu cảnh báo ở quy mô hệ sinh thái.
-- **Khác biệt giữa mã nguồn và gói.** LastPyMile đo khác biệt giữa kho mã và gói PyPI
+  ([Pan 2024](https://doi.org/10.1145/3597503.3639231) (chưa đọc toàn văn)).
+- **Khác biệt giữa mã nguồn và gói Python.** LastPyMile đo khác biệt giữa kho mã và gói PyPI
   ([Vu 2021](https://doi.org/10.1145/3468264.3468592) (chưa đọc toàn văn)), với mục tiêu phát hiện mã bị chèn vào chuỗi
-  cung ứng ([Ladisa 2023](https://doi.org/10.1109/sp46215.2023.10179304) (chưa đọc toàn văn)), không phải bản vá.
-  Gần đây, Alexopoulos và cộng sự lần nguồn gốc của thư viện C được đóng kèm trong gói Python để tránh bỏ sót và báo
-  thừa khi bản phân phối đã vá ngược ([Alexopoulos 2026](https://arxiv.org/abs/2603.18693) (chưa đọc toàn văn)); mục
-  tiêu là mã nguồn ngoài được đóng kèm, không phải phạm vi của chính gói.
+  cung ứng ([Ladisa 2023](https://doi.org/10.1109/sp46215.2023.10179304) (chưa đọc toàn văn)). Alexopoulos và cộng sự
+  lần nguồn gốc của thư viện C được đóng kèm trong gói Python để tránh bỏ sót và báo thừa khi bản phân phối đã vá ngược
+  ([Alexopoulos 2026](https://arxiv.org/abs/2603.18693) (chưa đọc toàn văn)); mục tiêu là mã ngoài được đóng kèm,
+  không phải phạm vi của chính gói.
 - **Chất lượng dữ liệu cảnh báo và công cụ quét.** Các công cụ phân tích thành phần cho kết quả khác nhau
   ([Imtiaz 2021](https://doi.org/10.1145/3475716.3475769) (chưa đọc toàn văn);
   [Dann 2022](https://doi.org/10.1109/tse.2021.3101739) (chưa đọc toàn văn)); việc ghép cảnh báo với commit vá là một
@@ -44,10 +49,19 @@ Các hướng gần nhất mà chúng tôi tìm được:
   [Zhang 2023](https://doi.org/10.1109/ase56229.2023.00058) (chưa đọc toàn văn)) dùng phạm vi của cảnh báo làm dữ
   liệu đầu vào.
 
-**Khoảng trống**: trong phạm vi các tìm kiếm đã làm, chưa có nghiên cứu nào kiểm phạm vi phiên bản của cảnh báo PyPI
-trực tiếp trên tệp phát hành ở quy mô hệ sinh thái, so sánh hai cơ sở dữ liệu cảnh báo trên cùng một tập đơn vị, phân
-biệt lỗi mốc với nhánh hết hỗ trợ bằng ngày phát hành, và đo độ tin cậy của chính phép kiểm bằng kiểm tay mù. Vì các
-tài liệu trên chưa được đọc toàn văn, khả năng chồng lấn một phần chưa được loại trừ hoàn toàn.
+**Khoảng trống.** Kiểm phiên bản bị ảnh hưởng ngay trên gói đã phát hành đã được làm cho Java, trên các tập CVE được
+chọn và dựng nhãn chuẩn bằng tay (Vision). Trong phạm vi các tìm kiếm đã làm, chưa có nghiên cứu nào:
+
+1. làm việc này cho PyPI ở quy mô toàn hệ sinh thái (mọi cảnh báo có commit vá dùng được, không chọn lọc), với một phép
+   kiểm đủ nhẹ để đọc từng phần hàng chục nghìn tệp phát hành;
+2. so sánh hai cơ sở dữ liệu cảnh báo (PyPA và GitHub) trên cùng một tập đơn vị;
+3. phân loại sai lệch có xác nhận bằng ngày phát hành, tách lỗi mốc khỏi nhánh hết hỗ trợ, bản vá ngược và bản tiền
+   phát hành, những trường hợp mà Vision không bàn tới;
+4. đánh giá mù tách độ đúng của phép đo khỏi độ đúng của kết luận về cảnh báo, và chỉ ra rằng commit được cảnh báo
+   tham chiếu là nguồn lỗi chính;
+5. công bố dữ liệu đóng băng mà CI dựng lại được.
+
+Phần lớn tài liệu trên chưa được đọc toàn văn, nên khả năng chồng lấn một phần chưa được loại trừ hoàn toàn.
 
 ## 3. Câu hỏi nghiên cứu
 
@@ -100,7 +114,7 @@ phiên bản; mở rộng sang npm và crates.io; gửi các ứng viên sửa �
 
 ## Tài liệu tham khảo
 
-Mọi tài liệu dưới đây chưa được đọc toàn văn; mô tả ở trên dựa vào tiêu đề và tóm tắt.
+Wu 2024a được đọc qua bản tóm tắt tự động của toàn văn (không phải văn bản gốc), nên con số cụ thể cần đối chiếu với bài gốc trước khi dùng lại. Các tài liệu khác chưa được đọc toàn văn; mô tả dựa vào tiêu đề và tóm tắt.
 
 - Alexopoulos và cs. (2026). The Bourne Identity: Provenance-Aware Vulnerability Analysis for Python Applications.
   arXiv:2603.18693. [Alexopoulos 2026](https://arxiv.org/abs/2603.18693) (chưa đọc toàn văn)
@@ -112,6 +126,8 @@ Mọi tài liệu dưới đây chưa được đọc toàn văn; mô tả ở t
   [Chen 2025](https://arxiv.org/abs/2509.03876) (chưa đọc toàn văn)
 - Cheng và cs. (2024). VERCATION: Precise Vulnerable Open-source Software Version Identification based on Static
   Analysis and LLM. arXiv:2408.07321. [Cheng 2024](https://arxiv.org/abs/2408.07321) (chưa đọc toàn văn)
+- Chen Z. và cs. (2026). Assessing the Cross-Version Applicability of Java Library Vulnerability Exploits.
+  arXiv:2603.25997 (ASE 2026). [Chen Z. 2026](https://arxiv.org/abs/2603.25997) (chưa đọc toàn văn)
 - Chinthanet và cs. (2021). Lags in the release, adoption, and propagation of npm vulnerability fixes. Empirical
   Software Engineering. [Chinthanet 2021](https://doi.org/10.1007/s10664-021-09951-x) (chưa đọc toàn văn)
 - Dann và cs. (2022). Identifying Challenges for OSS Vulnerability Scanners – A Study & Test Suite. IEEE TSE.
@@ -133,7 +149,7 @@ Mọi tài liệu dưới đây chưa được đọc toàn văn; mô tả ở t
 - Vu và cs. (2021). LastPyMile: identifying the discrepancy between sources and packages. ESEC/FSE 2021.
   [Vu 2021](https://doi.org/10.1145/3468264.3468592) (chưa đọc toàn văn)
 - Wu và cs. (2024a). Vision: Identifying Affected Library Versions for Open Source Software Vulnerabilities. ASE 2024.
-  [Wu 2024a](https://doi.org/10.1145/3691620.3695516) (chưa đọc toàn văn)
+  [Wu 2024a](https://doi.org/10.1145/3691620.3695516)
 - Wu và cs. (2024b). Identifying Affected Libraries and Their Ecosystems for Open Source Software Vulnerabilities.
   ICSE 2024. [Wu 2024b](https://doi.org/10.1145/3597503.3639582) (chưa đọc toàn văn)
 - Zhang và cs. (2023). Mitigating Persistence of Open-Source Vulnerabilities in Maven Ecosystem. ASE 2023.
